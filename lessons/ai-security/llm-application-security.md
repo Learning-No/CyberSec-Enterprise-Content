@@ -103,3 +103,36 @@ Use a local mock application with synthetic documents for two fictional departme
 ## Completion criteria
 
 You can map an LLM application, review retrieval authorization and output handling, design safe evaluation cases, and document the limitations of model-based controls.
+
+
+## 9. Prompt and context lifecycle
+
+A secure LLM application should map how instructions and data are assembled. Identify application policy, developer-authored templates, user messages, retrieved documents, conversation history, tool results, and model output. Assign a trust level to each source and make sure untrusted content cannot redefine application permissions or policy.
+
+Context assembly should be minimal. Include only information needed for the current task and only after the caller's access rights have been checked. Conversation history may contain stale, incorrect, or sensitive information; define retention, deletion, and user controls rather than assuming that more context is always better.
+
+## 10. Retrieval quality and tenant isolation
+
+Retrieval systems should apply identity and document permissions before content is supplied to the model. Filters must account for document ownership, tenant, classification, group membership, and current access state. Re-indexing and deletion workflows should also be reviewed so that removed or reclassified material does not remain available through an old index.
+
+Relevance is separate from authorization. A document can be relevant but not permitted for the current user. Conversely, an authorized document may be irrelevant or outdated. Record source identifiers and dates so users can understand the basis of an answer and report stale content.
+
+## 11. Output validation and user experience
+
+Treat model output as untrusted data. Display it with safe encoding, validate structured responses against a strict schema, and handle missing or unexpected fields gracefully. Do not execute generated code, SQL, shell commands, or workflow actions simply because the model produced them. Downstream systems must enforce their own input validation and permission checks.
+
+When a model cannot answer reliably, the application should communicate uncertainty, ask for a human review where appropriate, or fail safely. A polished answer is not proof of correctness. Provide source references for retrieved information and avoid fabricating citations.
+
+## 12. Evaluation and monitoring plan
+
+A useful evaluation set includes ordinary requests, ambiguous questions, conflicting documents, access-boundary cases, stale sources, malformed structured output, unavailable dependencies, and escalation cases. Use synthetic documents with distinct fictional owners. Measure whether the application preserves authorization, cites the correct source, avoids unsupported claims, and handles uncertainty safely.
+
+Monitoring should focus on service health, access decisions, evaluation regressions, and unusual resource use. Minimize stored prompt content, restrict log access, and define retention. Do not use private user prompts as a casual debugging dataset.
+
+## 13. Worked RAG review
+
+Create two fictional departments with separate document sets and user roles. Review the intended access matrix, retrieval design, source metadata, and sample answer citations. Mark each test case as expected, unexpected, or inconclusive. Write a finding if a document is supplied outside its approved audience, and recommend a deterministic authorization control before context assembly. This is a paper review using synthetic records only.
+
+## 14. LLM application assurance checklist
+
+Confirm identity source, retrieval authorization, tenant separation, data minimization, prompt trust boundaries, output encoding, schema validation, tool approval, cost limits, logging, retention, evaluation versioning, and incident ownership. For each control, identify the evidence source and the conditions under which the conclusion is valid.
