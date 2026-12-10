@@ -94,3 +94,28 @@ An instructor provides a set of synthetic identity, endpoint, and application ev
 ## Completion criteria
 
 You can identify relevant telemetry, formulate a defensive detection hypothesis, validate it with benign events, and explain coverage and response limitations.
+
+
+## 8. Telemetry architecture and data quality
+
+Detection quality depends on the full telemetry lifecycle: event generation, collection, transport, parsing, normalization, enrichment, storage, access, and retention. A gap at any stage can reduce visibility. A dashboard that displays no alerts does not prove that no relevant activity occurred; it may indicate missing sources, parsing errors, delayed ingestion, or an overly narrow detection rule.
+
+For each source, record the owner, system role, event categories, collection method, expected volume range, time synchronization, retention, access permissions, and health monitoring. Use a source coverage matrix to show which defensive questions can and cannot be answered.
+
+## 9. Detection logic and analytic quality
+
+A detection hypothesis should state the behavior of interest, the expected data source, the conditions that make an event noteworthy, known benign explanations, and the response owner. Evaluate precision and recall conceptually: a rule that alerts on too many normal events creates fatigue, while a rule that misses relevant behavior provides weak coverage. In a training exercise, use a small synthetic dataset and a documented expected outcome.
+
+A detection should be explainable. Analysts need to know which fields and conditions contributed to the alert, what context was added, and what uncertainty remains. Avoid rules that depend on one brittle field when a more stable combination of identity, asset, event type, and context is available.
+
+## 10. Alert triage and evidence handling
+
+Triage should establish the asset and identity involved, event time, source reliability, related records, expected business activity, and required escalation. Record facts separately from hypotheses. Keep a concise timeline and reference the original evidence location rather than copying large volumes of sensitive data into a ticket.
+
+## 11. Worked detection review
+
+Use a fictional set of labeled event summaries: routine maintenance, an approved role change, a failed service health check, and a synthetic policy deviation. For each, record the expected classification, supporting context, confidence, and next action. Identify one telemetry source that would improve confidence and one privacy consideration. Do not create real alerts or change monitoring rules.
+
+## 12. Detection validation report
+
+A validation report should include the hypothesis, scope, data sources, sample period, expected behavior, observed result, false-positive considerations, data-quality limitations, and recommended tuning. Use clear result labels: effective, partially effective, ineffective, inconclusive, or not tested. Explain why the result was assigned.
