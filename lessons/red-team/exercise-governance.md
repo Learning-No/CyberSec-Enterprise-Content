@@ -83,3 +83,32 @@ Use a completed fictional tabletop exercise and its sanitized observation notes.
 ## Completion criteria
 
 You can govern an exercise from approval through closure, handle evidence responsibly, evaluate outcomes fairly, and produce a decision-ready report.
+
+
+## 8. Governance artifacts and decision rights
+
+A governed exercise should have a single source of truth for its approved plan, risk register, contact list, participant roster, evidence-handling rules, and final report. Version each artifact and record who approved changes. If scope, schedule, participants, or methods change, route the change through the agreed approval process before proceeding.
+
+A responsibility matrix clarifies who is accountable for authorization, technical readiness, participant safety, privacy review, facilitation, evidence custody, and final reporting. The person who facilitates an exercise should not silently approve their own scope or accept business risk on behalf of the system owner.
+
+## 9. Evidence quality and privacy controls
+
+Evidence should be sufficient to support a conclusion but no broader than necessary. Record source, date and time, collector or facilitator, purpose, access restrictions, redaction, and retention requirement. Keep synthetic data labeled as synthetic. Avoid personal data, credentials, customer records, and unrelated content.
+
+Evidence quality includes completeness, integrity, relevance, and context. A screenshot without source or timestamp may be difficult to interpret. A copied event record may lose important metadata. Document how an artifact was prepared and preserve the original approved training package where policy requires it.
+
+## 10. Incident separation and stop decisions
+
+A simulation must not interfere with real incident handling. If participants observe a possible genuine security event, they should stop the simulation, preserve the minimum relevant information, notify the designated contact, and follow the organization's incident process. Do not investigate beyond the approved role or assume that a scenario label makes every event harmless.
+
+## 11. Reporting for different audiences
+
+Executives need the objective, business impact, major strengths, material gaps, decisions required, and accountable owners. Technical teams need the control requirement, sanitized evidence reference, confidence, contributing conditions, and retest criteria. Both audiences should see limitations and items that were not tested.
+
+## 12. Worked closure exercise
+
+Use a fictional tabletop report with three findings, one inconclusive result, and one item not tested. Assign an owner, target date, priority rationale, and verification evidence to each improvement. Draft a short closure note explaining which risks were reduced, which remain open, and who accepted any residual risk.
+
+## 13. Governance maturity indicators
+
+A mature program can show consistent authorization records, current scope, named safety contacts, controlled evidence, repeatable measurement, transparent limitations, tracked remediation, and documented closure. The number of exercises completed is less meaningful than whether each exercise produces accountable and verified improvement.
