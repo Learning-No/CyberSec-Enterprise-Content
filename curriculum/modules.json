@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "modules": [
+    {"id":"web-security-foundations","domain":"vapt","title":"Web Security Foundations","level":"foundation","objectives":["Explain HTTP request and response structure","Identify common web security design weaknesses","Describe safe validation and reporting workflows"]},
+    {"id":"api-security-foundations","domain":"vapt","title":"API Security Foundations","level":"foundation","objectives":["Explain API authentication and authorization","Recognize excessive data exposure and unsafe input handling","Document API security controls"]},
+    {"id":"network-security-foundations","domain":"vapt","title":"Network Security Foundations","level":"foundation","objectives":["Explain network services and trust boundaries","Interpret basic network inventory and traffic metadata","Prioritize remediation from evidence"]},
+    {"id":"android-security-foundations","domain":"vapt","title":"Android Security Foundations","level":"intermediate","objectives":["Explain Android application components","Describe secure local data storage and transport","Review mobile application security findings"]},
+    {"id":"infrastructure-security-foundations","domain":"vapt","title":"Infrastructure Security Foundations","level":"intermediate","objectives":["Explain infrastructure attack surface management","Review configuration and patch evidence","Write actionable infrastructure findings"]},
+    {"id":"windows-security","domain":"enterprise","title":"Windows Security","level":"foundation","objectives":["Explain Windows identity and access controls","Review host security configuration","Interpret relevant security events"]},
+    {"id":"linux-security","domain":"enterprise","title":"Linux Security","level":"foundation","objectives":["Explain Linux users, groups, and permissions","Review service and system configuration","Identify defensive hardening opportunities"]},
+    {"id":"identity-and-directory-services","domain":"enterprise","title":"Identity and Directory Services","level":"intermediate","objectives":["Explain directory identity concepts","Review authentication and authorization design","Recommend least-privilege improvements"]},
+    {"id":"internal-network-security","domain":"enterprise","title":"Internal Network Security","level":"intermediate","objectives":["Map enterprise trust boundaries conceptually","Review segmentation and access-control evidence","Prioritize defensive validation"]},
+    {"id":"cloud-security","domain":"enterprise","title":"Cloud Security","level":"intermediate","objectives":["Explain shared responsibility","Review identity, storage, and network configuration","Document cloud security risks"]},
+    {"id":"adversary-simulation-planning","domain":"red-team","title":"Adversary Simulation Planning","level":"intermediate","objectives":["Define written scope and rules of engagement","Map simulation objectives to defensive outcomes","Plan safety stops and stakeholder communications"]},
+    {"id":"security-telemetry-and-detection","domain":"red-team","title":"Security Telemetry and Detection","level":"intermediate","objectives":["Explain endpoint and network telemetry","Map behaviors to defensive detection opportunities","Evaluate detection coverage using benign test events"]},
+    {"id":"exercise-governance","domain":"red-team","title":"Exercise Governance and Reporting","level":"intermediate","objectives":["Document approvals and constraints","Track exercise risks and decisions","Produce an evidence-based executive report"]},
+    {"id":"ai-security-foundations","domain":"ai-security","title":"AI Security Foundations","level":"foundation","objectives":["Explain AI system components and trust boundaries","Identify data and model risk categories","Describe responsible AI security review"]},
+    {"id":"llm-application-security","domain":"ai-security","title":"LLM Application Security","level":"intermediate","objectives":["Explain prompt and context handling risks","Review data access and output validation controls","Design safe evaluation cases"]},
+    {"id":"ai-agent-security","domain":"ai-security","title":"AI Agent Security","level":"intermediate","objectives":["Explain agent tools and delegated permissions","Review approval boundaries and action logging","Recommend least-privilege agent design"]}
+  ]
+}
