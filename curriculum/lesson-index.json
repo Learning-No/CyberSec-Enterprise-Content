@@ -1,85 +1,85 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "modules": [
     {
       "module_id": "web-security-foundations",
       "lesson_path": "lessons/vapt/web-security-foundations.md",
-      "assessment_path": "assessments/vapt-web-foundations.json"
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "api-security-foundations",
       "lesson_path": "lessons/vapt/api-security-foundations.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "network-security-foundations",
       "lesson_path": "lessons/vapt/network-security-foundations.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "android-security-foundations",
       "lesson_path": "lessons/vapt/android-security-foundations.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "infrastructure-security-foundations",
       "lesson_path": "lessons/vapt/infrastructure-security-foundations.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "windows-security",
       "lesson_path": "lessons/enterprise/windows-security.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "linux-security",
       "lesson_path": "lessons/enterprise/linux-security.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "identity-and-directory-services",
       "lesson_path": "lessons/enterprise/identity-and-directory-services.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "internal-network-security",
       "lesson_path": "lessons/enterprise/internal-network-security.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "cloud-security",
       "lesson_path": "lessons/enterprise/cloud-security.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "adversary-simulation-planning",
       "lesson_path": "lessons/red-team/adversary-simulation-planning.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "security-telemetry-and-detection",
       "lesson_path": "lessons/red-team/security-telemetry-and-detection.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "exercise-governance",
       "lesson_path": "lessons/red-team/exercise-governance.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "ai-security-foundations",
       "lesson_path": "lessons/ai-security/ai-security-foundations.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "llm-application-security",
       "lesson_path": "lessons/ai-security/llm-application-security.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "ai-agent-security",
       "lesson_path": "lessons/ai-security/ai-agent-security.md",
-      "assessment_path": null
+      "assessment_path": "assessments/all-module-assessments.json"
     }
   ]
 }
