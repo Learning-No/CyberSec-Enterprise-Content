@@ -121,3 +121,27 @@ Use a fictional server inventory and sanitized configuration summaries. Review t
 ## 11. Linux review deliverable
 
 Document the host role, distribution and support state, approved baseline, identity model, service inventory, package governance, logging coverage, exceptions, and remediation plan. For each finding, separate observed configuration from assumptions about impact. Include an owner-approved retest criterion.
+
+## 7. Linux security model and configuration reasoning
+
+Linux access decisions combine user and group identity, file ownership, permission bits, access-control lists, process identity, capabilities, service configuration, and mandatory access-control frameworks where enabled. A permission review should consider the process accessing a resource, not only the person who owns the file. A service should use a dedicated identity with access limited to its purpose.
+
+Use role-based expectations. A database service, web service, build runner, and administrator workstation should not share the same access profile. Document why each service runs, which identity it uses, what files it needs, and who owns the configuration. Unnecessary services and packages increase maintenance burden and should be reviewed through approved change control.
+
+## 8. Secure update and package governance
+
+Package management supports controlled inventory and vendor updates. Define supported repositories, package authenticity expectations, update windows, emergency patch procedures, and rollback considerations. A package inventory should identify version, source, business owner, and support status.
+
+A version difference is not automatically a vulnerability. Confirm the affected component, vendor advisory, distribution backport policy, exposure, and installed package context. Record the evidence source and ask the platform owner to confirm ambiguous cases.
+
+## 9. Logging, time, and service accountability
+
+System, authentication, service, and audit logs should support investigation without collecting unnecessary private content. Review retention, access restrictions, time synchronization, forwarding health, and alert ownership. A configured source that is not reliably collected does not provide effective monitoring.
+
+## 10. Worked Linux configuration review
+
+Use a fictional server inventory and sanitized configuration summaries. Review service identity, application-directory ownership, update status, logging coverage, remote administration policy, and backup status. Identify one least-privilege improvement and one evidence gap. Do not execute commands on a public host or change a real system.
+
+## 11. Linux review deliverable
+
+Document host role, distribution support state, approved baseline, identity model, service inventory, package governance, logging coverage, exceptions, and remediation plan. Separate observed configuration from assumptions and include an owner-approved retest criterion.
