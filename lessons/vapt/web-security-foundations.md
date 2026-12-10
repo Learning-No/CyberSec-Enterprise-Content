@@ -146,3 +146,38 @@ You can explain the request lifecycle, distinguish identity from permissions, de
 ## Further reading
 
 Use current OWASP documentation and the official security guidance for the web framework used in your training environment. Confirm version-specific advice against the framework's maintained documentation.
+
+
+## 8. Deeper application security model
+
+A useful way to reason about a web application is to follow one request through every trust boundary. The browser collects input, but the server remains responsible for identity, authorization, validation, business rules, and data access. A page that hides a button from an ordinary user has improved usability, not enforced permission. The same action must be checked again by the server against the authenticated identity and the specific resource.
+
+Separate the following questions during a review:
+
+- **Identity:** who is making the request, and how was that identity established?
+- **Permission:** may this identity perform this action on this object in this context?
+- **Input meaning:** does the value match the expected type, range, and business rule?
+- **Output context:** will returned data be interpreted as text, markup, a URL, or another format?
+- **State:** is the operation valid in the current workflow state?
+- **Accountability:** can an approved reviewer understand which event occurred without exposing secrets?
+
+These controls are related but not interchangeable. Encryption does not correct a permission error; validation does not establish ownership; and logging does not prevent an unsafe action.
+
+## 9. Review evidence and reasoning
+
+A review should connect each observation to a control requirement. For example, a fictional training application may define that a learner can view only their own submission. The evidence package might contain the role matrix, a synthetic user record, the expected permission statement, and a sanitized result from an instructor-provided test case. The reviewer records whether the result matches the rule and whether the evidence is sufficient.
+
+Avoid turning a single observation into a broad conclusion. State the exact component and condition observed, identify what was not tested, and distinguish a confirmed control gap from a design question that needs an owner response. A severity rating should explain likelihood, impact, exposure, and compensating controls rather than relying on a label alone.
+
+## 10. Common misconceptions
+
+- HTTPS protects data in transit; it does not guarantee safe application authorization.
+- A hidden interface element is not a server-side access control.
+- A successful login does not mean every requested object belongs to that user.
+- A validation message in the browser does not replace server-side validation.
+- A scanner result is a lead for review, not proof of business impact.
+- A clean test result applies only to the scope, version, conditions, and evidence actually reviewed.
+
+## 11. Extended practice deliverable
+
+Use a fictional web application specification with three roles and a synthetic set of records. Produce a control map with one row each for identity, object authorization, input handling, output handling, session management, and audit logging. For every row, state the requirement, evidence available, observed result, confidence, and recommended owner action. Finish with a short executive summary that separates confirmed facts from assumptions.
