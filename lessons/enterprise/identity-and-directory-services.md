@@ -124,3 +124,29 @@ Use a fictional organization with learner, instructor, finance, and platform-adm
 ## 12. Identity review deliverable
 
 Create an identity control report covering lifecycle, authentication, federation, role design, privileged access, service identities, access review cadence, and audit evidence. Include a RACI-style responsibility table so requesters, approvers, operators, and reviewers are distinguishable. Define what evidence demonstrates successful offboarding and revocation.
+
+## 8. Identity lifecycle and access governance
+
+Identity governance begins when a person or service is onboarded and continues through role changes, leave, and offboarding. A joiner-mover-leaver process defines who requests access, who approves it, how it is provisioned, how changes are reviewed, and how access is removed. Delayed deprovisioning can leave access active after a business need ends.
+
+Access reviews need a clear inventory and accountable manager. Reviewers need identity owner, department or service, assigned roles, resource sensitivity, and business justification. Avoid approving access solely because it existed previously.
+
+## 9. Authentication, federation, and session trust
+
+Authentication may use passwords, multi-factor authentication, certificates, or federated identity. Federation allows an identity provider to establish identity for connected services, but relying applications still need to validate issuer, audience, signature, expiry, and account mapping.
+
+Session management should define issuance, renewal, expiry, revocation, device context, and response to suspected compromise. Strong authentication does not eliminate application authorization. A valid identity assertion must not grant more access than the relying service's policy allows.
+
+## 10. Privileged identity governance
+
+Privileged access should be separate from ordinary daily activity where practical. Define eligible administrators, approval requirements, time limits, emergency access, credential custody, monitoring, and periodic review. Emergency accounts need clear ownership, alerting, and post-use review.
+
+Service identities need a documented purpose, owner, dependencies, permitted resources, and credential rotation or certificate renewal process. Avoid embedding credentials in scripts or shared documents.
+
+## 11. Worked access review
+
+Use a fictional organization with learner, instructor, finance, and platform-administrator roles. Identify excessive combinations, stale access, missing owners, and a service identity without a documented purpose. Recommend a review sequence that protects continuity while removing unjustified permissions through approval.
+
+## 12. Identity review deliverable
+
+Create a report covering lifecycle, authentication, federation, role design, privileged access, service identities, review cadence, and audit evidence. Include responsibilities for requesters, approvers, operators, and reviewers. Define evidence for successful offboarding and revocation.
