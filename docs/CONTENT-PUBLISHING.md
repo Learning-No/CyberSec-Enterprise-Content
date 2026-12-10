@@ -2,43 +2,40 @@
 
 ## Source of truth
 
-This repository is the canonical source for EOSP domains, modules, lesson Markdown, and assessment definitions. The backend currently contains a versioned runtime snapshot in `app/content/` so the API can serve content without depending on a live GitHub request.
+This repository is the canonical source for EOSP domains, modules, lesson Markdown, and assessment definitions. The frontend consumes an approved static snapshot in `src/content/lesson-library.json` while the platform is operating in standalone mode.
 
-## Current published snapshot
+## Current curriculum snapshot
 
 - Curriculum version: `0.2.0`
+- Lesson index version: `0.4.0`
 - Modules: 16
 - Domains: VAPT, Enterprise Offensive Security, Red Team Operations, AI & LLM Security
-- Lessons: 16
-- Published knowledge checks: web security foundations
+- Detailed lesson files: 16
 
 ## Updating content
 
 1. Edit the relevant module, lesson, or assessment in this repository.
 2. Validate JSON files and check lesson metadata against `curriculum/lesson-index.json`.
-3. Review content for clarity, accuracy, authorization boundaries, and defensive learning outcomes.
-4. Update the backend runtime snapshot in the same release.
-5. Run backend tests and content validation.
-6. Merge the content and backend pull requests together as one coordinated release.
+3. Review content for clarity, accuracy, accessibility, authorization boundaries, and defensive learning outcomes.
+4. Synchronize the approved Markdown lessons into the frontend's static lesson library.
+5. Run content validation and the frontend production build.
+6. Merge the content and frontend changes after both reviews pass.
 
-## Learner assessment handling
+The backend repository remains separate and is not updated or connected as part of the current standalone content/frontend phase. When server integration is approved later, assessment grading and learner records can be moved to the backend as a separate coordinated project.
 
-Correct answers and explanations are stored server-side. The API returns only question IDs, prompts, and choices before submission. The server calculates the score and returns explanations after grading.
+## Assessment handling
+
+Canonical assessment definitions are maintained separately from the frontend. The standalone frontend currently includes small local practice checks for interface demonstration. Their answers and scores are browser-side and are not secure or official assessment results. A future production assessment must use server-side answer storage and grading.
 
 ## Safety boundary
 
-Lessons focus on concepts, defensive review, authorized local learning environments, safe validation, and reporting. Do not add instructions for attacking public systems, stealing credentials, evading monitoring, or deploying harmful tooling.
-
-## Administrative approval gate
-
-Instructor and administrator accounts can submit a content change proposal through the EOSP instructor workspace. A proposal records the module, proposed version, title, and change notes. Administrators can approve, reject, or request changes; each decision is recorded in the platform audit log.
-
-Approval is a governance decision only. It does not modify this repository, merge a pull request, update the backend runtime snapshot, or publish a lesson automatically. The actual release still requires a reviewed change in this repository, synchronized backend content, validation, and a coordinated merge.
+Lessons focus on concepts, defensive review, authorized local learning environments, safe validation, governance, and reporting. Red Team material uses synthetic events and tabletop exercises. Do not add instructions for attacking public systems, stealing credentials, evading monitoring, or deploying harmful tooling.
 
 ## Review checklist
 
-- Confirm the module and proposed version are correct.
-- Check technical accuracy and learning objectives.
+- Confirm the module and lesson-index references are correct.
+- Check technical accuracy, objectives, prerequisites, and estimated study time.
 - Check that examples remain limited to authorized, controlled learning.
-- Confirm there are no credentials, personal records, or secrets in the proposal.
+- Confirm there are no credentials, personal records, or secrets.
+- Ensure reporting guidance separates confirmed facts from assumptions.
 - Record clear reviewer notes explaining the decision.
