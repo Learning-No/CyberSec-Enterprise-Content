@@ -145,3 +145,30 @@ Use a fictional network diagram and communication matrix provided by an instruct
 ## Completion criteria
 
 You can explain common network components, read a communication matrix, describe segmentation and monitoring, and produce a finding that is evidence-based and safe to act upon.
+
+
+## 9. Reading a network architecture
+
+A network diagram should communicate business zones, trust boundaries, major services, management paths, and the controls that regulate communication. It should also identify the diagram's owner, version, and date. A diagram that shows only device icons and addresses is often insufficient because it does not explain why a connection exists or who approved it.
+
+Use a communication matrix to describe expected flows. Typical fields include source zone, destination zone, service purpose, protocol family, business owner, data sensitivity, approval reference, and monitoring expectation. Review the matrix with service owners; do not infer that an undocumented flow is malicious or unnecessary without context.
+
+## 10. Segmentation and control validation
+
+Segmentation reduces unnecessary communication between systems with different roles or sensitivity. Controls may exist at network boundaries, host firewalls, cloud security groups, service meshes, or identity-aware gateways. A review should consider whether the policy is understandable, owned, reviewed, and supported by evidence.
+
+A useful control statement is specific: “Only the approved application tier may communicate with the database service for the documented application purpose.” A vague statement such as “internal traffic is trusted” does not describe a defensible boundary. Review exceptions for business justification, accountable approval, expiry, and compensating monitoring.
+
+## 11. Network evidence and uncertainty
+
+Inventory, configuration exports, flow summaries, change records, and monitoring alerts answer different questions. Inventory explains what should exist; configuration evidence explains intended policy; flow records show observed communication; change records explain approved modifications; alerts show what a detection system considered noteworthy. Correlate these sources carefully and record their time ranges and known gaps.
+
+Do not treat a missing log as proof that an event did not happen. Logging coverage, time synchronization, retention, and collection health affect confidence. Use a confidence statement such as high, moderate, or limited, and explain the reason.
+
+## 12. Worked architecture exercise
+
+Review a fictional three-zone design containing a public presentation tier, an internal application tier, and a restricted data tier. The exercise package includes a communication matrix, asset owners, and sanitized flow summaries. Identify flows with a clear business purpose, flows that need owner confirmation, and flows that lack an approval reference. Recommend one segmentation improvement and one monitoring improvement. Do not attempt to connect to any real network.
+
+## 13. Prioritization worksheet
+
+Score a network observation using asset criticality, exposure, data sensitivity, control strength, evidence confidence, and operational impact. Explain which factor most influenced the priority. If a compensating control exists, describe its coverage and limitations. Assign an owner, target date, and verification evidence rather than recommending an unbounded “network lockdown.”
