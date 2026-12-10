@@ -83,3 +83,32 @@ Review a fictional cloud environment summary containing roles, storage classific
 ## Completion criteria
 
 You can explain shared responsibility, review cloud identity and data controls, assess logging and configuration governance, and write a prioritized cloud security finding.
+
+
+## 8. Cloud governance and account structure
+
+Cloud environments often use organizations, accounts or subscriptions, projects, folders, and resource groups to separate ownership and policy. A governance model should define who can create environments, which baseline controls apply, how exceptions are approved, and how ownership is transferred or removed. Unowned cloud resources create both security and cost risk.
+
+Shared responsibility varies by service model. A provider may operate physical infrastructure while the customer remains responsible for identity, data classification, configuration, application logic, and access policy. The exact division should be documented for each service rather than assumed from the product name.
+
+## 9. Cloud identity and workload permissions
+
+Human identities and workloads have different needs. Human access should follow role and business responsibilities, while workload identities should receive only the permissions needed for their function. Prefer short-lived, managed identity mechanisms where supported and avoid long-lived credentials embedded in source code or deployment artifacts.
+
+Review trust relationships, role inheritance, privileged assignments, emergency access, and access review evidence. A permission that is valid for one environment may be excessive in another. Production, development, and training environments should have deliberate separation and data handling rules.
+
+## 10. Storage, encryption, and data lifecycle
+
+For each storage service, identify the data owner, classification, access model, encryption responsibility, retention period, backup requirements, and deletion process. Public access should be an explicit business decision with an owner and review date, not an accidental default. Encryption is valuable but does not replace access control or data minimization.
+
+## 11. Logging, posture, and cost controls
+
+Centralized cloud audit records should capture important identity, policy, resource, and administrative changes. Review collection coverage, retention, access restrictions, alert routing, and time context. Cost and availability governance also matter: budgets, quotas, capacity planning, and graceful failure reduce the chance that an unexpected workload disrupts service.
+
+## 12. Worked cloud review
+
+Use a fictional cloud tenant diagram, role inventory, storage classification table, and sanitized policy summaries. Identify one excessive human permission, one workload identity with an unclear owner, one storage configuration requiring owner confirmation, and one missing audit source. Recommend remediation with a change owner and verification evidence.
+
+## 13. Cloud review deliverable
+
+Report the tenant or account scope, service model, shared-responsibility assumptions, identity design, network boundaries, data classification, logging, backup and recovery, cost governance, and exceptions. State the provider documentation version or date used and list controls that were outside the review.
