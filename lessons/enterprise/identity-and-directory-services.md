@@ -97,3 +97,30 @@ A fictional organization has five roles and a role-to-resource matrix. Review th
 ## Completion criteria
 
 You can explain centralized identity and federation, review account lifecycle and privilege governance, and recommend identity controls with measurable evidence.
+
+
+## 8. Identity lifecycle and access governance
+
+Identity governance begins when a person or service is onboarded and continues through role changes, leave, and offboarding. A joiner-mover-leaver process should define who requests access, who approves it, how it is provisioned, how changes are reviewed, and how access is removed. Delayed deprovisioning can leave access active after a business need has ended.
+
+Access reviews should be based on a clear inventory and accountable manager. Reviewers need enough context to make a decision: identity owner, department or service, assigned roles, last use where appropriate, resource sensitivity, and business justification. Avoid approving access solely because it existed previously.
+
+## 9. Authentication, federation, and session trust
+
+Authentication methods may include passwords, multi-factor authentication, certificates, or federated identity. Each method has lifecycle and recovery risks. Federation allows one identity provider to establish identity for connected services, but relying applications still need to validate issuer, audience, signature, expiry, and the intended account mapping.
+
+Session management should define issuance, renewal, expiry, revocation, device context, and response to suspected compromise. Strong authentication does not eliminate the need for application authorization. A valid identity assertion should not grant more access than the relying service's policy allows.
+
+## 10. Privileged identity governance
+
+Privileged access should be separate from ordinary daily activity where practical. Define eligible administrators, approval requirements, time limits, emergency access, credential custody, monitoring, and periodic review. Emergency accounts require especially clear ownership, alerting, and post-use review.
+
+Service identities should have a documented purpose, owner, dependencies, permitted resources, and credential rotation or certificate renewal process. Avoid embedding credentials in scripts or shared documents. Reports should reference the secret-management control without reproducing the secret itself.
+
+## 11. Worked access review
+
+Use a fictional organization with learner, instructor, finance, and platform-administrator roles. The supplied matrix contains several role assignments and synthetic access-review comments. Identify excessive combinations, stale access, missing owners, and a service identity without a documented purpose. Recommend a review sequence that protects business continuity while removing unjustified permissions through approval.
+
+## 12. Identity review deliverable
+
+Create an identity control report covering lifecycle, authentication, federation, role design, privileged access, service identities, access review cadence, and audit evidence. Include a RACI-style responsibility table so requesters, approvers, operators, and reviewers are distinguishable. Define what evidence demonstrates successful offboarding and revocation.
