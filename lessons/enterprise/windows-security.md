@@ -106,3 +106,54 @@ Review a fictional Windows server baseline and a small set of sanitized event su
 ## Completion criteria
 
 You can explain Windows identity and privilege concepts, review host configuration evidence, interpret event context, and propose a safe, verifiable hardening improvement.
+
+
+## 7. Windows security architecture in context
+
+Windows security is a combination of identity, access tokens, local and domain policy, host protection, application control, and centralized management. A successful sign-in creates a security context, but that context does not automatically grant access to every resource. The effective permission depends on group membership, resource access-control entries, inheritance, policy, and the operation being requested.
+
+When reviewing a Windows environment, distinguish local accounts from centrally managed identities, interactive users from service identities, and ordinary privileges from administrative privileges. Service accounts should have a documented owner, purpose, permitted systems, credential lifecycle, and monitoring expectation. Shared accounts weaken accountability because actions cannot be confidently attributed to one person.
+
+## 8. Policy, configuration, and change control
+
+A security baseline should be tailored to the device's role. A workstation, application server, domain controller, and isolated lab host have different operational needs. Compare the current evidence with the approved baseline version and record exceptions. Do not apply a generic hardening checklist without understanding service dependencies and change approval.
+
+A useful review record includes the setting, expected value, observed value, evidence source, business reason, exception owner, and proposed correction. Configuration changes should have a maintenance window, rollback plan, validation step, and service owner approval.
+
+## 9. Event interpretation and investigation context
+
+Event records become meaningful when correlated with identity, device, network, and change information. Consider time synchronization, host identity, account type, sign-in context, expected user activity, and known maintenance. A single event should not be treated as proof of compromise without corroboration.
+
+Preserve the original record reference and document any transformation applied to a working copy. Redact personal information and secrets from reports. If a training package includes a simulated event, keep it clearly labeled so it cannot be confused with production telemetry.
+
+## 10. Worked baseline review
+
+Review a fictional server baseline with sections for supported version, patch compliance, endpoint protection, host firewall, disk protection, audit policy, remote administration, and local administrator membership. The evidence package includes one approved exception and two configuration differences. Identify which difference requires immediate owner clarification, which is an accepted exception, and which can be planned for the next change window. Explain the evidence and uncertainty for each decision.
+
+## 11. Windows review deliverable
+
+Produce a concise host security review containing host role, owner, baseline version, identity findings, configuration observations, event-collection coverage, approved exceptions, and prioritized recommendations. Each recommendation should include a responsible owner and a verification method. State explicitly which controls were not assessed.
+
+## 7. Windows security architecture in context
+
+Windows security combines identity, access tokens, local and domain policy, host protection, application control, and centralized management. A successful sign-in establishes a security context; it does not grant access to every resource. Effective permission depends on group membership, resource access-control entries, inheritance, policy, and the requested operation.
+
+Distinguish local accounts from centrally managed identities, interactive users from service identities, and ordinary privileges from administrative privileges. Service accounts need a documented owner, purpose, permitted systems, credential lifecycle, and monitoring expectation. Shared accounts weaken accountability because actions cannot be confidently attributed to one person.
+
+## 8. Policy, configuration, and change control
+
+A security baseline should match the device role. A workstation, application server, identity server, and isolated lab host have different operational needs. Compare evidence with the approved baseline version and record exceptions. Do not apply a generic hardening checklist without understanding dependencies and change approval.
+
+A useful review record includes the setting, expected value, observed value, evidence source, business reason, exception owner, and proposed correction. Configuration changes require an owner, maintenance window, rollback plan, validation step, and service approval.
+
+## 9. Event interpretation and investigation context
+
+Correlate event records with identity, device, network, and change information. Consider time synchronization, host identity, account type, sign-in context, expected activity, and maintenance. A single event is not proof of compromise without corroboration. Preserve original record references and redact secrets or unnecessary personal information from reports.
+
+## 10. Worked baseline review
+
+Review a fictional server baseline covering supported version, patch compliance, endpoint protection, host firewall, disk protection, audit policy, remote administration, and local administrator membership. The evidence package includes one approved exception and two configuration differences. Identify which difference needs owner clarification, which is accepted, and which can be planned for the next change window. Explain evidence and uncertainty.
+
+## 11. Windows review deliverable
+
+Produce a host security review containing host role, owner, baseline version, identity findings, configuration observations, event-collection coverage, exceptions, and prioritized recommendations. Each recommendation needs an owner and verification method. State which controls were not assessed.

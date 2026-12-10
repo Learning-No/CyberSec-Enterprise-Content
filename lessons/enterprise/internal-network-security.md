@@ -85,3 +85,52 @@ Use a fictional three-tier application diagram and a communication matrix. Ident
 ## Completion criteria
 
 You can explain enterprise zones, review a communication matrix, evaluate segmentation evidence, and recommend a safe change with owner and retest criteria.
+
+
+## 7. Designing a defensible internal network
+
+An internal network should be designed around business services and trust boundaries rather than a broad assumption that everything inside one address range is trusted. Separate user, application, data, management, guest, and specialized device functions where risk and operational needs justify it. The exact design depends on business architecture, but each zone should have a named owner and documented purpose.
+
+A communication policy should describe allowed relationships and the business reason for each. Avoid rules that are broader than necessary or have no expiry. Management interfaces deserve special treatment because they can affect many systems. Administrative access should use approved management paths, strong identity controls, and monitoring.
+
+## 8. Segmentation review and exceptions
+
+Review segmentation as a policy lifecycle: requirement, owner, approval, implementation record, monitoring, periodic review, and retirement. An exception should name the affected assets, reason, duration, risk owner, compensating controls, and expiry. A temporary rule that has no review date can become permanent by accident.
+
+Segmentation evidence may include architecture diagrams, policy exports, change records, flow summaries, and owner interviews. Each source has limitations. A diagram shows intended design, while flow data shows observed communication during a specific period. Neither alone proves that all permitted paths are necessary.
+
+## 9. Resilience and operational dependencies
+
+Network controls must preserve availability for approved business services. Consider DNS, time synchronization, routing, name resolution, certificate services, monitoring, and management dependencies. A proposed restriction should be assessed for unintended effects and should include a rollback plan.
+
+## 10. Worked zone review
+
+Review a fictional network with office users, application services, a restricted data tier, management services, and guest access. Use a supplied communication matrix and sanitized flow summaries to identify unclear business purposes and overly broad policy descriptions. Recommend one narrowly scoped policy clarification, one ownership improvement, and one monitoring coverage improvement. No network changes are performed.
+
+## 11. Internal network report
+
+Include the network scope, architecture version, zones, critical dependencies, policy owners, exceptions, monitoring coverage, evidence period, and limitations. Prioritize findings by asset criticality, exposure, and confidence. Clearly distinguish intended communication from observed communication.
+
+## 7. Designing a defensible internal network
+
+An internal network should be designed around business services and trust boundaries rather than an assumption that everything inside one address range is trusted. Separate user, application, data, management, guest, and specialized device functions where risk and operational needs justify it. Each zone should have a named owner and documented purpose.
+
+A communication policy should describe allowed relationships and the business reason for each. Avoid rules broader than necessary or without expiry. Management interfaces deserve special treatment because they can affect many systems. Administrative access should use approved management paths, strong identity controls, and monitoring.
+
+## 8. Segmentation review and exceptions
+
+Review segmentation as a policy lifecycle: requirement, owner, approval, implementation record, monitoring, periodic review, and retirement. An exception should name affected assets, reason, duration, risk owner, compensating controls, and expiry. A temporary rule without a review date can become permanent.
+
+Evidence may include architecture diagrams, policy exports, change records, flow summaries, and owner interviews. A diagram shows intended design; flow data shows observed communication during a specific period. Neither alone proves every permitted path is necessary.
+
+## 9. Resilience and operational dependencies
+
+Network controls must preserve availability for approved services. Consider DNS, time synchronization, routing, name resolution, certificate services, monitoring, and management dependencies. A proposed restriction needs impact assessment and a rollback plan.
+
+## 10. Worked zone review
+
+Review a fictional network with office users, application services, a restricted data tier, management services, and guest access. Use a communication matrix and sanitized flow summaries to identify unclear business purposes and overly broad policy descriptions. Recommend one policy clarification, one ownership improvement, and one monitoring improvement. No network changes are performed.
+
+## 11. Internal network report
+
+Include scope, architecture version, zones, critical dependencies, policy owners, exceptions, monitoring coverage, evidence period, and limitations. Prioritize findings by asset criticality, exposure, and confidence. Distinguish intended communication from observed communication.

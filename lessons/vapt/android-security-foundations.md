@@ -121,3 +121,28 @@ Review a fictional app manifest summary and permission-to-feature table supplied
 ## Completion criteria
 
 You can explain the Android app structure, evaluate permission necessity, describe secure storage and transport, and report findings using authorized synthetic evidence.
+
+
+## 8. Mobile application trust boundaries
+
+A mobile application operates across several boundaries: application code, operating-system services, local storage, network services, third-party libraries, and the person using the device. A permission request should be connected to a feature and a clear user benefit. A component exposed to other applications should have a documented purpose and an appropriate access policy.
+
+Review the complete data lifecycle. Identify where information is collected, processed, cached, transmitted, logged, backed up, and deleted. Data that is not needed should not be collected. Data that must be retained should have a classification, owner, retention period, and protection requirement.
+
+## 9. Secure storage and platform integration
+
+Use platform-supported security facilities appropriate to the sensitivity and lifecycle of the information. Avoid storing secrets in source code, ordinary preferences, debug output, or unprotected backups. Consider whether screenshots, clipboard operations, notifications, analytics, and crash reports could unintentionally reveal private information.
+
+Platform integration deserves a separate review. Deep links, intents, exported components, content providers, and inter-process communication should accept only the data and callers required by the feature. Validate incoming data and avoid trusting a caller merely because it is another application on the same device.
+
+## 10. Build and supply-chain assurance
+
+A mobile release should be traceable to a source revision, build process, signing identity, dependency set, and release approval. Teams should know which libraries are included, whether they are maintained, what permissions they request, and how security updates are delivered. A dependency inventory supports vulnerability response and reduces uncertainty during incident investigation.
+
+## 11. Worked mobile review
+
+Use an instructor-provided test build and synthetic user profile. Trace a fictional profile field from entry to display, local storage, network transmission, logs, and deletion. At each step, record the purpose, protection, and evidence. Review a sample permission manifest and explain whether each permission is necessary for the stated feature. Do not install unknown applications or inspect another person's device.
+
+## 12. Mobile finding quality
+
+A mobile finding should identify the application name and version, operating-system context, component or data flow, expected control, observed behavior, privacy or business impact, and a practical remediation. Include only sanitized evidence. If the finding depends on a device configuration or release variant, state that condition explicitly. Retest against the same version context or document why the context changed.

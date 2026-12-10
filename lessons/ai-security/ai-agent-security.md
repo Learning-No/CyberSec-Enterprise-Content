@@ -94,3 +94,35 @@ Design a fictional read-only study assistant that can search a synthetic course 
 ## Completion criteria
 
 You can map an agent's tools and permissions, define approval boundaries, protect memory and logs, and design safe failure and revocation controls.
+
+## 9. Agent action lifecycle
+
+An agent workflow is a sequence of proposed actions, policy checks, tool calls, observations, and final reporting. The model may propose a next step, but the application decides whether it is allowed. Separate planning from execution and keep authorization in deterministic code or a policy service.
+
+For every tool, document purpose, owner, permitted inputs, output sensitivity, side effects, access scope, timeout, failure behavior, and audit requirements. Read-only tools differ from tools that change records or send messages. High-impact actions require explicit approval and should present the exact action and target to the reviewer.
+
+## 10. Delegated identity and least authority
+
+An agent should not inherit broad user or administrator permissions simply because it operates on behalf of a person. Define whether it acts with a restricted service identity, delegated user context, or narrowly scoped token. Apply permission checks at the point of action and keep credentials out of model context and ordinary conversation memory.
+
+Separate the ability to discover information from the ability to modify it. Use short-lived access where supported, restrict destinations, and record which identity approved each consequential operation. Revoke access when a workflow ends or an integration is no longer needed.
+
+## 11. Tool output and memory as untrusted inputs
+
+Tool results, retrieved files, web content, and stored memory may contain errors or instructions that conflict with policy. Treat them as data. Validate structure, provenance, freshness, and authorization before using them in a later step. A tool result cannot grant new permissions or silently change the approved purpose.
+
+Memory needs a clear purpose, classification, retention period, and deletion process. Store the minimum useful information and avoid retaining secrets or sensitive personal data. Users should understand what context influences an agent and how to correct it.
+
+## 12. Reliability, rollback, and safe failure
+
+Agent workflows can fail because a tool is unavailable, an input is ambiguous, a response is malformed, or a dependency changes. Define bounded retries, timeouts, idempotency for repeatable operations, rollback where possible, and human escalation. If a safe decision cannot be made, stop rather than improvise a consequential action.
+
+Logs should capture workflow ID, policy decision, tool name, approval reference, result status, and relevant timestamps while excluding secrets and unnecessary private content. A reviewer should reconstruct the decision without storing every sensitive prompt.
+
+## 13. Worked agent design review
+
+Review a fictional assistant that can search an internal synthetic knowledge base and draft a change request but cannot submit it. Map identity, retrieval filter, tool permissions, approval point, output validation, and audit trail. Identify the additional control required before a future version could submit a request. Use architecture diagrams and mock records only.
+
+## 14. Agent assurance checklist
+
+Verify tool inventory and ownership, least-privilege identities, authorization at action time, approval for consequential changes, input/output validation, untrusted content handling, memory minimization, auditability, failure limits, rollback, and periodic access review. Record whether each control is implemented, designed but unverified, absent, or not applicable.

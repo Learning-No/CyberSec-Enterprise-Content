@@ -151,3 +151,28 @@ Use a fictional asset inventory containing a mix of supported and unsupported sy
 ## Completion criteria
 
 You can describe the vulnerability management lifecycle, interpret approved asset and advisory records, prioritize risks with a clear rationale, and define evidence-based remediation and retesting.
+
+
+## 10. Vulnerability management data model
+
+A vulnerability record is useful only when it is connected to an asset and an accountable owner. A mature record normally contains the affected product and version, asset identifier, environment, business service, exposure, vendor reference, detection source, validation state, severity rationale, remediation owner, target date, exception status, and retest evidence.
+
+Keep separate fields for technical severity and business priority. A technically severe issue on an isolated test asset may have a different urgency from a moderately rated issue affecting a critical exposed service. Explain the factors used rather than silently changing a score.
+
+## 11. Remediation lifecycle and exceptions
+
+The lifecycle normally includes intake, validation, deduplication, risk assessment, assignment, remediation planning, change approval, implementation, verification, and closure. Each transition should have an owner and an evidence requirement. If remediation cannot be completed by the target date, record the reason, residual risk, compensating controls, accountable risk owner, and review or expiry date.
+
+An exception is not a permanent removal from governance. It should be time-bounded and revisited when the asset, exposure, threat context, or control environment changes. Risk acceptance belongs to an authorized business owner, not to the person who discovered the issue.
+
+## 12. Asset criticality and exposure
+
+Prioritization should consider the role of the asset, data classification, external exposure, dependency relationships, service availability requirements, and recovery capability. Asset inventories should identify authoritative owners and lifecycle state. Unknown ownership is itself a governance gap because no one can reliably approve or verify a change.
+
+## 13. Worked remediation exercise
+
+Use a fictional asset register containing a public web service, an internal file service, and a non-production workstation. The exercise includes sanitized vendor advisory summaries and patch status records. Create a prioritized remediation queue, explain the order, identify one duplicate record, and draft an exception request for a fictional maintenance constraint. Include the exact evidence needed to close each item after an approved change.
+
+## 14. Infrastructure review report
+
+A concise report should summarize the environment reviewed, inventory coverage, baseline used, vulnerability data source, validation limits, prioritized findings, accepted exceptions, and unresolved ownership questions. Provide a remediation tracker with unique IDs and dates. Do not claim that a system is secure because one scan or one configuration snapshot was clean.
