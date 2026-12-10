@@ -12,6 +12,21 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m json.tool curriculum/domains.json > /dev/null
-      - run: python -m json.tool curriculum/modules.json > /dev/null
-      - run: python -m json.tool assessments/vapt-web-foundations.json > /dev/null
+      - name: Validate curriculum JSON
+        run: |
+          python -m json.tool curriculum/domains.json > /dev/null
+          python -m json.tool curriculum/modules.json > /dev/null
+          python -m json.tool curriculum/lesson-index.json > /dev/null
+          python -m json.tool assessments/vapt-web-foundations.json > /dev/null
+      - name: Verify lesson manifest
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path(".")
+          manifest = json.loads((root / "curriculum/lesson-index.json").read_text())
+          assert len(manifest["modules"]) == 16
+          for item in manifest["modules"]:
+              assert (root / item["lesson_path"]).is_file(), item["lesson_path"]
+          print("Validated 16 lesson files.")
+          PY
