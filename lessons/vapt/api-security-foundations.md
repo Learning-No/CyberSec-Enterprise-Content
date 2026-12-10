@@ -142,3 +142,38 @@ Use an instructor-provided API contract for a fictional course platform. Review 
 ## Completion criteria
 
 You can explain the API request lifecycle, map permissions to operations and records, assess data minimization, and write a clear review note using only authorized synthetic evidence.
+
+
+## 9. API authorization decision model
+
+An API permission decision should consider more than whether a token is present. A useful review model asks: who is the caller, what action is requested, which object is involved, what relationship does the caller have to that object, and what business state applies? The service should evaluate these facts for every protected request. A role such as “support” may allow a limited set of support actions, but it should not automatically grant access to every customer's records.
+
+Review both function-level and object-level authorization. Function-level authorization asks whether the identity may use a capability. Object-level authorization asks whether the identity may use that capability on the specific record. Field-level controls add another layer: a caller may be allowed to view a record but not every internal field. These decisions should be documented in a permission matrix.
+
+## 10. API contract quality
+
+A strong API contract describes:
+- Endpoint purpose, method, and expected caller role.
+- Required and optional fields, data types, limits, and accepted formats.
+- Authentication requirements and object ownership rules.
+- Success and error response schemas.
+- Pagination, sorting, and filtering behavior.
+- Rate and resource-use expectations.
+- Versioning, deprecation, and compatibility policy.
+- Data classification and retention expectations.
+
+A contract is a communication tool, not proof that runtime behavior matches the design. Compare the documented contract with sanitized, approved evidence from the training environment. Record differences and request owner confirmation when a behavior is ambiguous.
+
+## 11. Error handling and operational observability
+
+Errors should help legitimate clients recover without disclosing implementation details, secrets, internal identifiers, or private records. Consistent status codes and structured error identifiers make support easier. Logs should record security-relevant context such as request correlation ID, actor reference, operation, outcome, and timestamp while avoiding authorization headers, passwords, session tokens, and unnecessary personal data.
+
+Rate governance should be tied to business needs. Consider separate limits for expensive operations, authentication workflows, bulk exports, and ordinary reads. A safe review uses approved sample workloads and documented thresholds; it does not attempt to exhaust a live service.
+
+## 12. Worked design review
+
+For a fictional training API that manages course submissions, write a permission table for learner, instructor, and administrator roles. Include list, read, create, update, review, and export actions. For each action, specify whether ownership or module assignment changes the decision. Then review a synthetic response schema and identify fields that are unnecessary for the caller. Recommend a minimal response and an audit event for each sensitive state change.
+
+## 13. API review quality checklist
+
+Before closing a review, confirm that the evidence identifies the API version, environment, role, object relationship, expected result, observed result, and limitations. Confirm that sensitive values have been removed from notes. Every recommendation should name a control owner and a retest condition. A finding is not complete merely because an endpoint returned an error; the reviewer must explain whether the response demonstrates the intended policy.
