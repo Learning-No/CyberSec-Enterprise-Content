@@ -3,37 +3,146 @@ id: web-security-foundations
 title: Web Security Foundations
 domain: vapt
 level: foundation
+prerequisites: []
+estimated_minutes: 75
+assessment: vapt-web-foundations-check
+objectives:
+  - Explain the browser, application, and server roles in a web request.
+  - Distinguish authentication, authorization, validation, encoding, and session management.
+  - Review common web security control failures using documented evidence.
+  - Produce a clear, risk-based finding with practical remediation.
 ---
 
 # Web Security Foundations
 
+## Why this module matters
+
+Web applications support banking, education, shopping, healthcare, and internal business work. A small design mistake can expose information or allow an action to be performed by the wrong person. A professional VAPT reviewer therefore studies how an application is designed, identifies where trust changes, checks whether security controls are consistently applied, and communicates evidence so the owner can fix the issue.
+
+This module teaches the foundations from a defensive review perspective. Practice only in an instructor-provided sandbox or a deliberately designed local training application. Do not test public websites or systems belonging to another person or organization.
+
 ## Learning objectives
-- Describe HTTP request and response structure
-- Explain authentication, authorization, validation, and output encoding
-- Recognize common web risk categories and document remediation
 
-## Lesson overview
-A web application exchanges HTTP requests and responses. Security depends on server-side identity checks, access-control decisions, safe input handling, careful output encoding, secure session handling, and useful logging.
+By the end, you should be able to:
 
-## 1. HTTP request and response
-A request includes a method, path, headers, and sometimes a body. The server returns a status code, headers, and response body. HTTPS protects data in transit but does not make application logic secure.
+- Describe the browser, network, web server, application, and data-store roles.
+- Read the main parts of an HTTP request and response at a conceptual level.
+- Explain the difference between authentication and authorization.
+- Describe input validation, output encoding, session protection, and secure error handling.
+- Identify useful evidence for a security review without collecting secrets or personal data.
+- Write a concise finding with impact, remediation, and retest criteria.
 
-## 2. Core application controls
-Authentication verifies identity. Authorization checks permissions. Validation enforces expected formats and business rules. Output encoding prevents untrusted content from being interpreted as active browser content. Enforce these controls on the server.
+## 1. How a web application works
 
-## 3. Assessment boundaries
-Before any assessment, confirm written authorization, scope, approved test accounts, permitted methods, schedule, and stop conditions. Use only a deliberately designed local training application or an instructor-provided sandbox.
+A web application commonly has a client, an application service, and one or more data services.
 
-## 4. Professional reporting
-Record the affected component, preconditions, expected and observed behavior, non-sensitive evidence, potential impact, recommended remediation, and retest result.
+- **Browser/client:** displays the interface and sends requests. It is not a trusted enforcement point because users can inspect and change client-side state.
+- **Web server or gateway:** receives connections, applies transport and routing rules, and forwards requests to application services.
+- **Application:** applies business rules, authenticates users, authorizes actions, validates data, and coordinates work.
+- **Data store:** holds application records. Access should be limited to the application identities and operations that need it.
+- **Monitoring:** records relevant security events and makes them available for investigation.
 
-## Key takeaways
-- HTTPS protects transport, not application authorization.
-- Client-side UI restrictions are not a security boundary.
-- Use written scope and non-sensitive evidence.
+A typical interaction includes a request method, a path, headers, and sometimes a body. The server returns a status code, headers, and a response body. HTTPS protects data while it travels between endpoints, but it does not automatically make application logic secure.
+
+## 2. Identity and access control
+
+**Authentication** answers, “Who is making this request?” **Authorization** answers, “Is this identity allowed to perform this action on this resource?”
+
+These checks must be applied on the server for every protected operation. Hiding a button, disabling a menu item, or storing a role name in browser code does not provide real authorization. The server must derive the authenticated identity from a trusted session or token and evaluate the requested action against policy.
+
+A useful review considers:
+- Whether sign-in and sign-out behavior is defined.
+- Whether sessions expire and can be revoked.
+- Whether sensitive actions require an appropriate level of verification.
+- Whether role and ownership checks occur on every relevant server route.
+- Whether access is removed when a person's role or employment status changes.
+
+Use synthetic accounts and records in a sandbox. Do not use another person's credentials or real customer data.
+
+## 3. Input validation and output handling
+
+Input validation checks that submitted data matches expected types, lengths, formats, and business rules. Validation should happen on the server even if the browser also provides helpful feedback. A browser-side check improves usability; it cannot be trusted as the only control.
+
+Output encoding ensures that untrusted data is displayed as data rather than interpreted as active content by the browser. The correct encoding depends on the output context. Use established framework protections and avoid building security controls from improvised string manipulation.
+
+A reviewer should ask:
+- Are accepted values defined for each field?
+- Are unexpected or oversized values handled safely?
+- Is user-provided content encoded for its display context?
+- Are database operations parameterized through the framework or data-access layer?
+- Are errors generic to the user while useful diagnostic details remain in protected logs?
+
+## 4. Sessions, secrets, and transport
+
+A session represents an authenticated interaction. Session identifiers must be protected from unnecessary exposure and handled with secure cookie settings where cookies are used. Applications should use secure transport, appropriate expiry, rotation after important identity changes, and server-side revocation.
+
+Secrets such as API keys, signing keys, and database credentials should not be placed in source code, public repositories, screenshots, or client-side bundles. Use a managed secret store and restrict which service identities can retrieve each secret. Rotate exposed credentials through the organization's approved process.
+
+HTTPS is necessary for protecting data in transit, but it does not replace authorization, safe storage, secure application logic, or monitoring.
+
+## 5. Common review themes
+
+Use these categories to organize a review:
+
+| Review area | Defensive question | Evidence to record |
+|---|---|---|
+| Access control | Is each action checked server-side? | Role matrix, approved test result, relevant route |
+| Data protection | Is only necessary data returned? | Redacted response example and data classification |
+| Input handling | Are values validated on the server? | Field rules and safe test observations |
+| Output handling | Is untrusted content encoded? | Framework configuration and rendered result |
+| Session management | Are sessions protected and revocable? | Documented settings and test account behavior |
+| Error handling | Are sensitive internals hidden from users? | Redacted error behavior and logging design |
+| Logging | Can important events be investigated? | Event names, timestamps, retention, access controls |
+
+A single observation is not automatically a vulnerability. Confirm the expected behavior, relevant preconditions, and business context before writing a finding.
+
+## 6. Safe review workflow
+
+1. **Confirm authorization:** obtain written permission, exact scope, approved accounts, permitted review methods, timing, and stop conditions.
+2. **Understand the design:** review diagrams, user roles, data classifications, and documented business flows.
+3. **Build a control checklist:** map each important flow to authentication, authorization, validation, data protection, and logging requirements.
+4. **Use a sandbox:** work with synthetic records and instructor-approved test cases only.
+5. **Record evidence carefully:** capture the minimum information needed; redact tokens, identifiers, personal data, and secrets.
+6. **Assess impact:** explain the affected asset, realistic consequence, required conditions, and uncertainty.
+7. **Recommend a fix:** name the control that should change and who should own it.
+8. **Retest through approval:** verify the fix in the approved environment and record the result.
+
+Stop if the environment differs from the approved scope, data appears real or sensitive, availability is affected, or an unexpected system is reached. Notify the designated instructor or owner.
+
+## 7. Writing a useful finding
+
+A useful finding contains:
+- **Title:** short and specific.
+- **Affected component:** application area or documented route.
+- **Observation:** what was seen, using non-sensitive evidence.
+- **Expected behavior:** the control that should apply.
+- **Impact:** the plausible business and technical consequence.
+- **Severity rationale:** likelihood, impact, exposure, and compensating controls.
+- **Recommendation:** a practical change, not just “make it secure.”
+- **Retest criteria:** what evidence would demonstrate that the issue is resolved.
+
+Avoid unsupported claims. If evidence is incomplete, state the limitation.
+
+## Key terms
+
+- **HTTP:** the request/response protocol used by web applications.
+- **Authentication:** verification of identity.
+- **Authorization:** permission evaluation for an action or resource.
+- **Validation:** checking that input follows defined rules.
+- **Output encoding:** representing data safely in its output context.
+- **Session:** server-recognized state associated with an interaction.
+- **Trust boundary:** a point where data or control crosses between components with different trust assumptions.
 
 ## Safe learning activity
-Use an instructor-provided sandbox, a deliberately designed local training application, or approved documentation. Keep all practice within written authorization and avoid real credentials or personal data. Record observations and remediation recommendations rather than attempting actions against public or third-party systems.
+
+In a local training application, review a fictional role matrix and a set of synthetic request/response examples supplied by an instructor. For each example, identify which control is responsible, what evidence supports your conclusion, and what remediation would be appropriate. Do not connect the exercise to public services or real accounts.
+
+**Deliverable:** a one-page review note containing scope, three control observations, one prioritized improvement, and retest criteria.
 
 ## Completion criteria
-Explain the objectives in your own words, identify the relevant defensive controls, and write a concise evidence-based summary with practical recommendations.
+
+You can explain the request lifecycle, distinguish identity from permissions, describe server-side enforcement, identify safe evidence, and write a finding that another engineer can reproduce and remediate within the approved lab.
+
+## Further reading
+
+Use current OWASP documentation and the official security guidance for the web framework used in your training environment. Confirm version-specific advice against the framework's maintained documentation.
