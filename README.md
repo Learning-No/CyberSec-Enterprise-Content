@@ -4,18 +4,18 @@ Canonical, versioned curriculum and learning materials for the **Enterprise Offe
 
 ## Curriculum coverage
 
-The curriculum now contains **22 detailed modules** across four domains:
+The curriculum now contains **22 detailed modules** across five domains:
 
-1. **VAPT — 11 modules:** VAPT Fundamentals and Methodology; Web, API, Network, Android, and Infrastructure Security Foundations; and five corresponding advanced assessment modules.
-2. **Enterprise Offensive Security — 5 modules:** Windows, Linux, identity and directory services, internal networks, and cloud security.
-3. **Red Team Operations — 3 modules:** authorized simulation planning, defensive telemetry and detection, exercise governance, and reporting.
-4. **AI & LLM Security — 3 modules:** AI foundations, LLM application security, and AI agent security.
+1. **VAPT — 6 modules:** VAPT Fundamentals and Methodology plus Web, API, Network, Android, and Infrastructure Security Foundations.
+2. **Advanced Penetration Testing — 5 modules:** Web Application Penetration Testing, API Security Testing, Network Penetration Testing, Android Application Penetration Testing, and Infrastructure Penetration Testing.\n3. **Enterprise Offensive Security — 5 modules:** Windows, Linux, identity and directory services, internal networks, and cloud security.
+4. **Red Team Operations — 3 modules:** authorized simulation planning, defensive telemetry and detection, exercise governance, and reporting.
+5. **AI & LLM Security — 3 modules:** AI foundations, LLM application security, and AI agent security.
 
 ### VAPT progression
 
 - **Beginner foundation:** authorization, scope, networking, operating systems, web concepts, identity, assessment lifecycle, risk, evidence, and reporting.
 - **Technology foundations:** web, API, network, Android, and infrastructure security.
-- **Advanced assessment:** deeper control reviews for web applications, APIs, enterprise networks, Android applications, and infrastructure.
+\n### Advanced Penetration Testing progression\n\nThe five specialist modules are maintained as a separate domain, with their supplied titles, topic lists, order, and outcome statements retained. Lessons are designed around authorized environments, safe validation, synthetic evidence, defensive controls, and professional reporting.
 
 ## Every lesson includes
 
