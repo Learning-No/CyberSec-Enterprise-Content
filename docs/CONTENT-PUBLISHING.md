@@ -7,10 +7,14 @@ This repository is the canonical source for EOSP domains, modules, lesson Markdo
 ## Current curriculum snapshot
 
 - Curriculum version: `0.2.0`
-- Lesson index version: `0.4.0`
-- Modules: 16
+- Lesson index version: `0.5.0`
+- Modules: 22
 - Domains: VAPT, Enterprise Offensive Security, Red Team Operations, AI & LLM Security
-- Detailed lesson files: 16
+- Detailed lesson files: 22
+
+## VAPT learning progression
+
+The VAPT pathway begins with **VAPT Fundamentals and Assessment Methodology**, then progresses through five technology foundations (web, API, network, Android, and infrastructure). Learners then complete the corresponding five advanced assessment modules. Advanced lessons require the relevant foundation and emphasize secure design review, approved evidence, safe validation, risk analysis, remediation, and retesting.
 
 ## Updating content
 
@@ -25,7 +29,7 @@ The backend repository remains separate and is not updated or connected as part 
 
 ## Assessment handling
 
-Canonical assessment definitions are maintained separately from the frontend. The standalone frontend currently includes small local practice checks for interface demonstration. Their answers and scores are browser-side and are not secure or official assessment results. A future production assessment must use server-side answer storage and grading.
+Canonical assessment definitions are maintained separately from the frontend. The standalone frontend currently includes local practice checks for interface demonstration. Their answers and scores are browser-side and are not secure or official assessment results. A future production assessment must use server-side answer storage and grading.
 
 ## Safety boundary
 
