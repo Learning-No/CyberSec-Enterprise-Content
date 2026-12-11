@@ -1,7 +1,7 @@
 ---
 id: advanced-network-security-assessment
-title: Advanced Network Security Assessment
-domain: vapt
+title: Network Penetration Testing
+domain: advanced-penetration-testing
 level: advanced
 prerequisites:
   - network-security-foundations
@@ -15,7 +15,7 @@ objectives:
   - Prioritize network findings and define remediation verification.
 ---
 
-# Advanced Network Security Assessment
+# Network Penetration Testing
 
 ## Purpose
 
@@ -95,3 +95,17 @@ Use a fictional three-zone enterprise diagram with a sanitized service inventory
 ## Completion criteria
 
 You can interpret network evidence, review service and segmentation controls, assess monitoring coverage using synthetic events, and produce a prioritized network security report.
+
+
+## Official curriculum outline
+
+1. Network Reconnaissance & Enumeration
+2. Service & Version Exploitation
+3. VPN & VLAN Attacks
+4. Nmap Advanced Scanning Techniques
+5. Firewall & IDS/IPS Evasion
+6. Metasploit Framework — Enterprise Usage
+
+**Outcome:** Map enterprise networks, evade perimeter defences and exploit exposed services.
+
+All practical learning uses explicitly authorized, isolated environments and synthetic evidence. Topics involving exploitation, bypass, evasion, or privilege boundaries are handled as safe conceptual review, control validation, defensive analysis, and reporting—not operational instructions against real systems.

@@ -1,7 +1,7 @@
 ---
 id: advanced-api-security-assessment
-title: Advanced API Security Assessment
-domain: vapt
+title: API Security Testing
+domain: advanced-penetration-testing
 level: advanced
 prerequisites:
   - api-security-foundations
@@ -15,7 +15,7 @@ objectives:
   - Create an evidence-based API assessment report using synthetic requests and responses.
 ---
 
-# Advanced API Security Assessment
+# API Security Testing
 
 ## Purpose
 
@@ -106,3 +106,17 @@ Review a fictional learning-platform API specification with learner, instructor,
 ## Completion criteria
 
 You can assess an API inventory, interpret authorization matrices, review REST and GraphQL control designs, evaluate token policies, and report API risks using synthetic evidence.
+
+
+## Official curriculum outline
+
+1. REST & GraphQL API Enumeration
+2. OWASP API Security Top 10
+3. Broken Object / Function Level Authorization (BOLA / BFLA)
+4. API Rate Limiting & Mass Assignment Attacks
+5. JWT Exploitation
+6. Postman / Insomnia for API Testing
+
+**Outcome:** Run end-to-end offensive assessments on enterprise REST & GraphQL APIs.
+
+All practical learning uses explicitly authorized, isolated environments and synthetic evidence. Topics involving exploitation, bypass, evasion, or privilege boundaries are handled as safe conceptual review, control validation, defensive analysis, and reporting—not operational instructions against real systems.

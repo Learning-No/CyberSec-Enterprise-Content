@@ -1,7 +1,7 @@
 ---
 id: advanced-infrastructure-security-assessment
-title: Advanced Infrastructure Security Assessment
-domain: vapt
+title: Infrastructure Penetration Testing
+domain: advanced-penetration-testing
 level: advanced
 prerequisites:
   - infrastructure-security-foundations
@@ -16,7 +16,7 @@ objectives:
   - Prepare client-ready infrastructure findings and remediation tracking.
 ---
 
-# Advanced Infrastructure Security Assessment
+# Infrastructure Penetration Testing
 
 ## Purpose
 
@@ -102,3 +102,16 @@ Use a fictional enterprise inventory with sanitized Nessus/OpenVAS-style finding
 ## Completion criteria
 
 You can interpret infrastructure inventories and sanitized scan reports, evaluate privilege and patch governance, prioritize remediation, and prepare an evidence-based enterprise assessment report.
+
+
+## Official curriculum outline
+
+1. Infrastructure Reconnaissance
+2. Exploitation of Common Enterprise Services
+3. Report Writing for Enterprise Clients
+4. Vulnerability Scanning (Nessus / OpenVAS)
+5. Privilege Escalation Techniques
+
+**Outcome:** Breach external infrastructure and deliver client-ready VAPT reports.
+
+All practical learning uses explicitly authorized, isolated environments and synthetic evidence. Topics involving exploitation, bypass, evasion, or privilege boundaries are handled as safe conceptual review, control validation, defensive analysis, and reporting—not operational instructions against real systems.

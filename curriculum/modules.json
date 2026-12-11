@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "modules": [
     {
       "id": "web-security-foundations",
@@ -191,8 +191,8 @@
     },
     {
       "id": "advanced-web-application-security-assessment",
-      "domain": "vapt",
-      "title": "Advanced Web Application Security Assessment",
+      "domain": "advanced-penetration-testing",
+      "title": "Web Application Penetration Testing",
       "level": "advanced",
       "objectives": [
         "Evaluate web applications against current OWASP guidance and secure-design principles.",
@@ -203,8 +203,8 @@
     },
     {
       "id": "advanced-api-security-assessment",
-      "domain": "vapt",
-      "title": "Advanced API Security Assessment",
+      "domain": "advanced-penetration-testing",
+      "title": "API Security Testing",
       "level": "advanced",
       "objectives": [
         "Review REST and GraphQL API design, identity, authorization, and data exposure.",
@@ -215,8 +215,8 @@
     },
     {
       "id": "advanced-network-security-assessment",
-      "domain": "vapt",
-      "title": "Advanced Network Security Assessment",
+      "domain": "advanced-penetration-testing",
+      "title": "Network Penetration Testing",
       "level": "advanced",
       "objectives": [
         "Interpret approved network architecture, asset inventory, and service exposure evidence.",
@@ -227,8 +227,8 @@
     },
     {
       "id": "advanced-android-application-security-assessment",
-      "domain": "vapt",
-      "title": "Advanced Android Application Security Assessment",
+      "domain": "advanced-penetration-testing",
+      "title": "Android Application Penetration Testing",
       "level": "advanced",
       "objectives": [
         "Review Android package structure, manifest declarations, components, and permissions.",
@@ -239,8 +239,8 @@
     },
     {
       "id": "advanced-infrastructure-security-assessment",
-      "domain": "vapt",
-      "title": "Advanced Infrastructure Security Assessment",
+      "domain": "advanced-penetration-testing",
+      "title": "Infrastructure Penetration Testing",
       "level": "advanced",
       "objectives": [
         "Assess infrastructure asset exposure, configuration, service ownership, and lifecycle evidence.",

@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "modules": [
     {
       "module_id": "web-security-foundations",
@@ -88,27 +88,27 @@
     },
     {
       "module_id": "advanced-web-application-security-assessment",
-      "lesson_path": "lessons/vapt/advanced-web-application-security-assessment.md",
+      "lesson_path": "lessons/advanced-penetration-testing/advanced-web-application-security-assessment.md",
       "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "advanced-api-security-assessment",
-      "lesson_path": "lessons/vapt/advanced-api-security-assessment.md",
+      "lesson_path": "lessons/advanced-penetration-testing/advanced-api-security-assessment.md",
       "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "advanced-network-security-assessment",
-      "lesson_path": "lessons/vapt/advanced-network-security-assessment.md",
+      "lesson_path": "lessons/advanced-penetration-testing/advanced-network-security-assessment.md",
       "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "advanced-android-application-security-assessment",
-      "lesson_path": "lessons/vapt/advanced-android-application-security-assessment.md",
+      "lesson_path": "lessons/advanced-penetration-testing/advanced-android-application-security-assessment.md",
       "assessment_path": "assessments/all-module-assessments.json"
     },
     {
       "module_id": "advanced-infrastructure-security-assessment",
-      "lesson_path": "lessons/vapt/advanced-infrastructure-security-assessment.md",
+      "lesson_path": "lessons/advanced-penetration-testing/advanced-infrastructure-security-assessment.md",
       "assessment_path": "assessments/all-module-assessments.json"
     }
   ]

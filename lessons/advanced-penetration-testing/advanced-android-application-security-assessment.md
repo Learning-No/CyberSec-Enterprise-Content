@@ -1,7 +1,7 @@
 ---
 id: advanced-android-application-security-assessment
-title: Advanced Android Application Security Assessment
-domain: vapt
+title: Android Application Penetration Testing
+domain: advanced-penetration-testing
 level: advanced
 prerequisites:
   - android-security-foundations
@@ -15,7 +15,7 @@ objectives:
   - Produce a privacy-conscious mobile assessment report using an authorized test build.
 ---
 
-# Advanced Android Application Security Assessment
+# Android Application Penetration Testing
 
 ## Purpose
 
@@ -93,3 +93,17 @@ Review an instructor-provided sample manifest, dependency report, and fictional 
 ## Completion criteria
 
 You can review an authorized Android build's architecture, permissions, data flows, and dependencies, interpret sanitized tool output, and report mobile security risks responsibly.
+
+
+## Official curriculum outline
+
+1. Android Architecture & APK Structure
+2. Insecure Data Storage & Communication
+3. Root Detection & SSL Pinning Bypass
+4. Static & Dynamic Analysis
+5. Reverse Engineering with JADX / Frida
+6. Mobile Security Testing Framework (MobSF)
+
+**Outcome:** Reverse-engineer APKs and exploit mobile client-side vulnerabilities.
+
+All practical learning uses explicitly authorized, isolated environments and synthetic evidence. Topics involving exploitation, bypass, evasion, or privilege boundaries are handled as safe conceptual review, control validation, defensive analysis, and reporting—not operational instructions against real systems.

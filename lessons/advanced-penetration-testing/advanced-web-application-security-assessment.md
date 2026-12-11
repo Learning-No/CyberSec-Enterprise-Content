@@ -1,7 +1,7 @@
 ---
 id: advanced-web-application-security-assessment
-title: Advanced Web Application Security Assessment
-domain: vapt
+title: Web Application Penetration Testing
+domain: advanced-penetration-testing
 level: advanced
 prerequisites:
   - web-security-foundations
@@ -15,7 +15,7 @@ objectives:
   - Produce evidence-based findings and remediation recommendations.
 ---
 
-# Advanced Web Application Security Assessment
+# Web Application Penetration Testing
 
 ## Purpose and boundaries
 
@@ -123,3 +123,21 @@ Given a fictional shopping application design, review sanitized snippets and a r
 ## Completion criteria
 
 You can review a web application's major security control areas, map observations to recognized risk categories, explain safe validation limits, and produce actionable findings using synthetic evidence.
+
+
+## Official curriculum outline
+
+1. OWASP Top 10 — Deep Exploitation
+2. Cross-Site Scripting (Stored, Reflected, DOM-based)
+3. Business Logic Vulnerabilities
+4. XML External Entity (XXE) Attacks
+5. File Upload & Path Traversal Exploitation
+6. SQL Injection (Advanced, Blind, Out-of-Band)
+7. Authentication & Session Management Attacks
+8. Server-Side Request Forgery (SSRF)
+9. Insecure Deserialization
+10. Burp Suite Professional — Advanced Workflows
+
+**Outcome:** Identify, exploit and report critical web vulnerabilities using professional methodology.
+
+All practical learning uses explicitly authorized, isolated environments and synthetic evidence. Topics involving exploitation, bypass, evasion, or privilege boundaries are handled as safe conceptual review, control validation, defensive analysis, and reporting—not operational instructions against real systems.
