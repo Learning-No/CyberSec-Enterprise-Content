@@ -862,5 +862,329 @@
         "explanation": "Action logs support auditability while minimizing sensitive data."
       }
     ]
+  },
+  "vapt-fundamentals-and-methodology": {
+    "title": "VAPT Fundamentals and Assessment Methodology — Knowledge Check",
+    "pass_mark": 75,
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What must be confirmed before an assessment begins?",
+        "choices": [
+          "Written authorization and exact scope",
+          "That a host responds to a ping",
+          "A list of public targets",
+          "A way to disable monitoring"
+        ],
+        "answer": "Written authorization and exact scope",
+        "explanation": "Authorization defines approved assets, methods, limits, and contacts."
+      },
+      {
+        "id": "q2",
+        "prompt": "What is the main difference between authentication and authorization?",
+        "choices": [
+          "Authentication proves identity; authorization evaluates permissions",
+          "They mean exactly the same thing",
+          "Authorization encrypts traffic",
+          "Authentication defines network routes"
+        ],
+        "answer": "Authentication proves identity; authorization evaluates permissions",
+        "explanation": "Identity and permission checks solve different problems."
+      },
+      {
+        "id": "q3",
+        "prompt": "What should a reviewer do when a scanner reports a vulnerability?",
+        "choices": [
+          "Validate it against asset and vendor evidence",
+          "Assume it is always exploitable",
+          "Publish the result without review",
+          "Delete the logs"
+        ],
+        "answer": "Validate it against asset and vendor evidence",
+        "explanation": "Tool output is a lead and requires context and validation."
+      },
+      {
+        "id": "q4",
+        "prompt": "Which item makes a finding actionable?",
+        "choices": [
+          "Evidence, impact, owner, remediation, and retest criteria",
+          "A severity label only",
+          "An unredacted password",
+          "A vague warning"
+        ],
+        "answer": "Evidence, impact, owner, remediation, and retest criteria",
+        "explanation": "A useful report supports ownership and verification."
+      }
+    ]
+  },
+  "advanced-web-application-security-assessment": {
+    "title": "Advanced Web Application Security Assessment — Knowledge Check",
+    "pass_mark": 75,
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What is the safest primary defense against SQL injection?",
+        "choices": [
+          "Parameterized queries",
+          "Longer error messages",
+          "Client-side validation alone",
+          "Hiding the submit button"
+        ],
+        "answer": "Parameterized queries",
+        "explanation": "Bound parameters keep input separate from query structure."
+      },
+      {
+        "id": "q2",
+        "prompt": "Where should business authorization rules be enforced?",
+        "choices": [
+          "On the server for each protected action",
+          "Only in browser navigation",
+          "Only in CSS",
+          "Only in client-side JavaScript"
+        ],
+        "answer": "On the server for each protected action",
+        "explanation": "Client controls can be changed and are not a security boundary."
+      },
+      {
+        "id": "q3",
+        "prompt": "What is an appropriate way to review XML parser risk in this curriculum?",
+        "choices": [
+          "Inspect parser configuration and confirm unsafe external entity features are disabled",
+          "Send external entity payloads to public services",
+          "Read files from a server",
+          "Redirect parser requests to internal systems"
+        ],
+        "answer": "Inspect parser configuration and confirm unsafe external entity features are disabled",
+        "explanation": "Configuration review and safe test evidence are sufficient for this learning objective."
+      },
+      {
+        "id": "q4",
+        "prompt": "What is required for a safe file-upload design?",
+        "choices": [
+          "Server-side validation, isolated storage, and access checks",
+          "Trust the filename and declared MIME type",
+          "Store uploads in an executable public folder",
+          "Skip size limits"
+        ],
+        "answer": "Server-side validation, isolated storage, and access checks",
+        "explanation": "Uploads require layered validation and safe storage."
+      }
+    ]
+  },
+  "advanced-api-security-assessment": {
+    "title": "Advanced API Security Assessment — Knowledge Check",
+    "pass_mark": 75,
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What does BOLA describe?",
+        "choices": [
+          "Missing authorization checks for access to a specific object",
+          "A broken network cable",
+          "A weak encryption algorithm",
+          "An API documentation format"
+        ],
+        "answer": "Missing authorization checks for access to a specific object",
+        "explanation": "Object-level authorization must be evaluated for each protected record."
+      },
+      {
+        "id": "q2",
+        "prompt": "What is a recommended defense against mass assignment?",
+        "choices": [
+          "Explicit request schemas and field allowlists",
+          "Bind every input field to internal objects",
+          "Expose server-managed fields",
+          "Trust client role labels"
+        ],
+        "answer": "Explicit request schemas and field allowlists",
+        "explanation": "Only intended, authorized fields should be writable."
+      },
+      {
+        "id": "q3",
+        "prompt": "What must a server do with a JWT?",
+        "choices": [
+          "Validate signature, issuer, audience, expiry, and relevant claims",
+          "Trust any decoded token",
+          "Use the token only because it is Base64 encoded",
+          "Store live tokens in public documentation"
+        ],
+        "answer": "Validate signature, issuer, audience, expiry, and relevant claims",
+        "explanation": "Decoding does not establish token authenticity or intended use."
+      },
+      {
+        "id": "q4",
+        "prompt": "Why are API rate limits important?",
+        "choices": [
+          "They help govern resource use and protect availability",
+          "They replace authorization",
+          "They guarantee data confidentiality",
+          "They remove the need for monitoring"
+        ],
+        "answer": "They help govern resource use and protect availability",
+        "explanation": "Rate governance helps protect service capacity and sensitive workflows."
+      }
+    ]
+  },
+  "advanced-network-security-assessment": {
+    "title": "Advanced Network Security Assessment — Knowledge Check",
+    "pass_mark": 75,
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What should define which network assets may be assessed?",
+        "choices": [
+          "Written scope and approved asset inventory",
+          "The fact that an address responds",
+          "A public search result",
+          "An employee's guess"
+        ],
+        "answer": "Written scope and approved asset inventory",
+        "explanation": "Reachability does not establish authorization."
+      },
+      {
+        "id": "q2",
+        "prompt": "What is the purpose of network segmentation?",
+        "choices": [
+          "Limit unnecessary communication between zones",
+          "Allow all traffic by default",
+          "Replace identity controls",
+          "Disable audit logging"
+        ],
+        "answer": "Limit unnecessary communication between zones",
+        "explanation": "Segmentation reduces unnecessary paths between trust zones."
+      },
+      {
+        "id": "q3",
+        "prompt": "How should IDS/IPS coverage be evaluated in this course?",
+        "choices": [
+          "With benign, pre-approved test events and simulated telemetry",
+          "By teaching ways to evade detection",
+          "By disabling monitoring",
+          "By testing unrelated public networks"
+        ],
+        "answer": "With benign, pre-approved test events and simulated telemetry",
+        "explanation": "Benign events allow control validation without evasion."
+      },
+      {
+        "id": "q4",
+        "prompt": "Does a service version string alone prove a vulnerability exists?",
+        "choices": [
+          "No; validate against vendor and configuration evidence",
+          "Yes, in every case",
+          "Only if a scanner says critical",
+          "Only when the service is public"
+        ],
+        "answer": "No; validate against vendor and configuration evidence",
+        "explanation": "Backports and configuration context can change applicability."
+      }
+    ]
+  },
+  "advanced-android-application-security-assessment": {
+    "title": "Advanced Android Application Security Assessment — Knowledge Check",
+    "pass_mark": 75,
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What should a reviewer examine in an Android manifest?",
+        "choices": [
+          "Components, permissions, and application configuration",
+          "Personal messages",
+          "Other apps' private storage",
+          "A user's passwords"
+        ],
+        "answer": "Components, permissions, and application configuration",
+        "explanation": "The manifest describes app components and permissions."
+      },
+      {
+        "id": "q2",
+        "prompt": "What is the safest scope for mobile app practice?",
+        "choices": [
+          "An instructor-provided test build with synthetic data",
+          "A stranger's phone",
+          "An unknown app from the internet",
+          "A production user's device"
+        ],
+        "answer": "An instructor-provided test build with synthetic data",
+        "explanation": "Authorized test builds protect privacy and scope."
+      },
+      {
+        "id": "q3",
+        "prompt": "What is a limitation of static and dynamic analysis tools?",
+        "choices": [
+          "Each has coverage gaps and results need interpretation",
+          "They prove an app is completely secure",
+          "They replace code review and judgment",
+          "They automatically authorize testing"
+        ],
+        "answer": "Each has coverage gaps and results need interpretation",
+        "explanation": "Tool output is evidence, not a guarantee."
+      },
+      {
+        "id": "q4",
+        "prompt": "What should happen to secrets in logs and reports?",
+        "choices": [
+          "They should be excluded or securely redacted",
+          "They should be copied into screenshots",
+          "They should be committed to source control",
+          "They should be shared with all learners"
+        ],
+        "answer": "They should be excluded or securely redacted",
+        "explanation": "Reports should minimize sensitive data."
+      }
+    ]
+  },
+  "advanced-infrastructure-security-assessment": {
+    "title": "Advanced Infrastructure Security Assessment — Knowledge Check",
+    "pass_mark": 75,
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What is the correct interpretation of a vulnerability scanner result?",
+        "choices": [
+          "A candidate finding that needs validation",
+          "Proof of successful compromise",
+          "A replacement for asset ownership",
+          "A guarantee of business impact"
+        ],
+        "answer": "A candidate finding that needs validation",
+        "explanation": "Scanner results can be stale, duplicated, or not applicable."
+      },
+      {
+        "id": "q2",
+        "prompt": "How should privilege boundaries be assessed in this curriculum?",
+        "choices": [
+          "Review role definitions, approvals, and access records",
+          "Attempt to obtain elevated access",
+          "Reuse another person's credentials",
+          "Disable audit records"
+        ],
+        "answer": "Review role definitions, approvals, and access records",
+        "explanation": "The lesson focuses on governance and access design."
+      },
+      {
+        "id": "q3",
+        "prompt": "Who should approve production infrastructure changes?",
+        "choices": [
+          "The authorized system owner through change governance",
+          "Any learner",
+          "A scanner tool",
+          "An unrelated external user"
+        ],
+        "answer": "The authorized system owner through change governance",
+        "explanation": "Changes require accountable owner approval."
+      },
+      {
+        "id": "q4",
+        "prompt": "Which report detail supports remediation tracking?",
+        "choices": [
+          "Asset owner, evidence, priority, due date, and retest status",
+          "An unverified exploit claim",
+          "A private key",
+          "A vague risk statement"
+        ],
+        "answer": "Asset owner, evidence, priority, due date, and retest status",
+        "explanation": "Clear ownership and retest criteria support closure."
+      }
+    ]
   }
 }
