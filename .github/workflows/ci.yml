@@ -35,7 +35,7 @@ jobs:
           for item in manifest["modules"]:
               assert (root / item["lesson_path"]).is_file(), item["lesson_path"]
               lesson = (root / item["lesson_path"]).read_text()
-              assert lesson.startswith("---\\n"), item["lesson_path"]
+              assert lesson.startswith("---"), item["lesson_path"]
           for module_id, assessment in assessments.items():
               assert assessment["pass_mark"] == 75, module_id
               assert len(assessment["questions"]) >= 4, module_id
