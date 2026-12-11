@@ -1,9 +1,61 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "domains": [
-    {"id":"vapt","title":"VAPT","description":"Foundations of authorized security assessment and responsible reporting.","modules":["web-security-foundations","api-security-foundations","network-security-foundations","android-security-foundations","infrastructure-security-foundations"]},
-    {"id":"enterprise","title":"Enterprise Offensive Security","description":"Enterprise identity, operating systems, infrastructure, and cloud security from a controlled lab and defensive validation perspective.","modules":["windows-security","linux-security","identity-and-directory-services","internal-network-security","cloud-security"]},
-    {"id":"red-team","title":"Red Team Operations","description":"Governed adversary simulation, detection validation, exercise planning, and reporting.","modules":["adversary-simulation-planning","security-telemetry-and-detection","exercise-governance"]},
-    {"id":"ai-security","title":"AI & LLM Security","description":"Secure AI system design, risk assessment, evaluation, and responsible testing.","modules":["ai-security-foundations","llm-application-security","ai-agent-security"]}
+    {
+      "id": "vapt",
+      "title": "VAPT",
+      "description": "Foundations of authorized security assessment and responsible reporting.",
+      "modules": [
+        "web-security-foundations",
+        "api-security-foundations",
+        "network-security-foundations",
+        "android-security-foundations",
+        "infrastructure-security-foundations"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "title": "Enterprise Offensive Security",
+      "description": "Enterprise identity, operating systems, infrastructure, and cloud security from a controlled lab and defensive validation perspective.",
+      "modules": [
+        "windows-security",
+        "linux-security",
+        "identity-and-directory-services",
+        "internal-network-security",
+        "cloud-security"
+      ]
+    },
+    {
+      "id": "red-team",
+      "title": "Red Team Operations",
+      "description": "Governed adversary simulation, detection validation, exercise planning, and reporting.",
+      "modules": [
+        "adversary-simulation-planning",
+        "security-telemetry-and-detection",
+        "exercise-governance"
+      ]
+    },
+    {
+      "id": "ai-security",
+      "title": "AI & LLM Security",
+      "description": "Secure AI system design, risk assessment, evaluation, and responsible testing.",
+      "modules": [
+        "ai-security-foundations",
+        "llm-application-security",
+        "ai-agent-security"
+      ]
+    },
+    {
+      "id": "advanced-penetration-testing",
+      "title": "Advanced Penetration Testing",
+      "description": "Specialized web, API, network, Android, and infrastructure penetration-testing curriculum, delivered through authorized, isolated learning environments and safe evidence-based assessment.",
+      "modules": [
+        "advanced-web-application-security-assessment",
+        "advanced-api-security-assessment",
+        "advanced-network-security-assessment",
+        "advanced-android-application-security-assessment",
+        "advanced-infrastructure-security-assessment"
+      ]
+    }
   ]
 }
