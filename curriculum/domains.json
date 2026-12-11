@@ -6,6 +6,7 @@
       "title": "VAPT",
       "description": "Foundations of authorized security assessment and responsible reporting.",
       "modules": [
+        "vapt-fundamentals-and-methodology",
         "web-security-foundations",
         "api-security-foundations",
         "network-security-foundations",
