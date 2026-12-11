@@ -24,18 +24,23 @@ jobs:
           import json
           from pathlib import Path
           root = Path(".")
+          modules = json.loads((root / "curriculum/modules.json").read_text())["modules"]
           manifest = json.loads((root / "curriculum/lesson-index.json").read_text())
           assessments = json.loads((root / "assessments/all-module-assessments.json").read_text())
-          assert len(manifest["modules"]) == 16
-          assert len(assessments) == 16
+          module_ids = {item["id"] for item in modules}
+          indexed_ids = {item["module_id"] for item in manifest["modules"]}
+          assessment_ids = set(assessments)
+          assert module_ids == indexed_ids, f"Module/index mismatch: {module_ids ^ indexed_ids}"
+          assert module_ids == assessment_ids, f"Module/assessment mismatch: {module_ids ^ assessment_ids}"
           for item in manifest["modules"]:
               assert (root / item["lesson_path"]).is_file(), item["lesson_path"]
-              assert item["module_id"] in assessments, item["module_id"]
+              lesson = (root / item["lesson_path"]).read_text()
+              assert lesson.startswith("---\\n"), item["lesson_path"]
           for module_id, assessment in assessments.items():
-              assert assessment["pass_mark"] == 75
-              assert len(assessment["questions"]) >= 4
+              assert assessment["pass_mark"] == 75, module_id
+              assert len(assessment["questions"]) >= 4, module_id
               for question in assessment["questions"]:
-                  assert question["answer"] in question["choices"]
-                  assert len(question["choices"]) == 4
-          print("Validated 16 lessons and 16 knowledge checks.")
+                  assert question["answer"] in question["choices"], (module_id, question["id"])
+                  assert len(question["choices"]) == 4, (module_id, question["id"])
+          print(f"Validated {len(module_ids)} lessons and {len(assessment_ids)} knowledge checks.")
           PY
